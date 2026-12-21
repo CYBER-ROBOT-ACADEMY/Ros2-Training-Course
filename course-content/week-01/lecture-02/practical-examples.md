@@ -1,6 +1,6 @@
 # Lecture 02 — Linux and the developer setup: practical examples
 
-[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · **Practical examples** · [Resources](resources.md)
+[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · **Practical examples** · [Resources](resources.md) · [Week 01 task](../tasks/weekly-task.md)
 
 Every hands-on activity of Lecture 02, in the order of the lecture. Each entry links to the full explanation in the
 [lecture content](lecture-content.md); the commands and expected results come from the workshop material.
@@ -12,22 +12,22 @@ yourself in the exercises below.
 [Before this lecture: set up Ubuntu 24.04](lecture-content.md#before-this-lecture-set-up-ubuntu-2404)). Do the exercises
 in your home folder. Run them in order: Practical Practise 2 starts from the result of Practical Practise 1.
 
-| # | Activity | Kind | Reference solution |
-|---|---|---|---|
-| 1 | [Open the terminal](#1--open-the-terminal) | Setup check | — |
-| 2 | [Navigate with `cd`, `ls`, and `pwd`](#2--navigate-with-cd-ls-and-pwd) | Terminal exercise | — |
-| 3 | [Create, write, read, and edit files](#3--create-write-read-and-edit-files) | Terminal exercise | — |
-| 4 | [Build `test_workspace`](#4--build-test_workspace) | Worked example | — |
-| 5 | [Practical Practise 1: `project_workspace`](#5--practical-practise-1-project_workspace) | Practice | [Solution](solutions/practical-practise-1-solution.md) |
-| 6 | [Copy, move, rename, and delete](#6--copy-move-rename-and-delete) | Terminal exercise and worked example | — |
-| 7 | [Practical Practise 2: organise `project_workspace`](#7--practical-practise-2-organise-project_workspace) | Practice | [Solution](solutions/practical-practise-2-solution.md) |
-| 8 | [Show a folder tree with `tree`](#8--show-a-folder-tree-with-tree) | Terminal exercise | — |
-| 9 | [View permissions](#9--view-permissions) | Terminal exercise | — |
-| 10 | [Check your developer tools](#10--check-your-developer-tools) | Setup check | — |
-| 11 | [Final Comprehensive Task](#11--final-comprehensive-task) | Task | [Solution](solutions/final-comprehensive-task-solution.md) |
-| 12 | [Git mini practice task](#12--git-mini-practice-task) | Practice | — |
+| # | Activity | Kind |
+|---|---|---|
+| 1 | [Open the terminal](#1--open-the-terminal) | Setup check |
+| 2 | [Navigate with `cd`, `ls`, and `pwd`](#2--navigate-with-cd-ls-and-pwd) | Terminal exercise |
+| 3 | [Create, write, read, and edit files](#3--create-write-read-and-edit-files) | Terminal exercise |
+| 4 | [Build `test_workspace`](#4--build-test_workspace) | Worked example |
+| 5 | [Practical Practise 1: `project_workspace`](#5--practical-practise-1-project_workspace) | Practice |
+| 6 | [Copy, move, rename, and delete](#6--copy-move-rename-and-delete) | Terminal exercise and worked example |
+| 7 | [Practical Practise 2: organise `project_workspace`](#7--practical-practise-2-organise-project_workspace) | Practice |
+| 8 | [Show a folder tree with `tree`](#8--show-a-folder-tree-with-tree) | Terminal exercise |
+| 9 | [View permissions](#9--view-permissions) | Terminal exercise |
+| 10 | [Check your developer tools](#10--check-your-developer-tools) | Setup check |
+| 11 | [Week 01 weekly task](#11--week-01-weekly-task) | Weekly task, submitted on Google Classroom |
+| 12 | [Git mini practice task](#12--git-mini-practice-task) | Practice |
 
-Try each exercise yourself before you open its solution.
+Check your work against the expected result of each exercise. Reference solutions are not published here.
 
 ---
 
@@ -115,7 +115,6 @@ Then fill and read the files with the `echo`, `cat`, and `nano` commands of the 
 `Hello.java`.
 
 **Expected result:** `4 directories, 3 files`, as in the lecture.
-**Reference solution:** [Practical Practise 1 — Solution](solutions/practical-practise-1-solution.md).
 
 ## 6 · Copy, move, rename, and delete
 
@@ -153,7 +152,6 @@ delete the copied `Hello.java` and `backup.sh` from `notes`. Do not delete the o
 
 **Expected result** (check with `ls`): `notes` contains only `main.txt`; `code/java/Hello.java` still exists; `main.txt`
 still exists in the main folder.
-**Reference solution:** [Practical Practise 2 — Solution](solutions/practical-practise-2-solution.md).
 
 ## 8 · Show a folder tree with `tree`
 
@@ -195,17 +193,16 @@ ls -l
 
 ROS 2 is used from Unit 2; see the course note in the lecture before you install it.
 
-## 11 · Final Comprehensive Task
+## 11 · Week 01 weekly task
 
-**Purpose:** bring the lecture together: folders, files, `tree`, and redirecting output to a file.
-**Task:** [Final Comprehensive Task](tasks/final-comprehensive-task.md).
+**Purpose:** bring the lecture together: folders, files, `tree`, and saving the output of a command to a file.
+**Task:** [Week 01 — Weekly Task](../tasks/weekly-task.md). Deadline: Wednesday, December 30, 2026, 12:00 PM (Jordan
+time).
 **Prerequisites:** exercises 2–8.
 
-**Expected result:** the items listed under *Submission* in the task: the output of `tree ~/ros2_workspace`, the
-contents of `~/ros2_workspace/README.md` and `~/ros2_workspace/config/setup_notes.txt`, and a picture of the `tree`
-output in the terminal.
-**Reference solution:** [Final Comprehensive Task — Solution](solutions/final-comprehensive-task-solution.md). Review it
-only after attempting the task yourself.
+**Expected result:** the four deliverables of the task: the output of `tree ~/ros2_workspace`, the contents of
+`~/ros2_workspace/README.md` and `~/ros2_workspace/config/setup_notes.txt`, and a screenshot of the `tree` output in the
+terminal, submitted in your course repository as the task describes.
 
 ## 12 · Git mini practice task
 
@@ -219,4 +216,4 @@ example: use the URL of your own practice repository.
 
 ---
 
-[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · **Practical examples** · [Resources](resources.md)
+[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · **Practical examples** · [Resources](resources.md) · [Week 01 task](../tasks/weekly-task.md)

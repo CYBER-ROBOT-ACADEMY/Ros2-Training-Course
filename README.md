@@ -80,7 +80,7 @@ Lectures are listed by week. A lecture's topic and links appear as soon as it is
 | Week | Lecture | Topic | Materials |
 |:---:|:---:|---|---|
 | 1 | 01 | Robot Fundamentals | [Lecture](course-content/week-01/lecture-01/lecture-content.md) · [Examples](course-content/week-01/lecture-01/practical-examples.md) · [Resources](course-content/week-01/lecture-01/resources.md) |
-| 1 | 02 | Linux and the Developer Setup | [Lecture](course-content/week-01/lecture-02/lecture-content.md) · [Examples](course-content/week-01/lecture-02/practical-examples.md) · [Resources](course-content/week-01/lecture-02/resources.md) |
+| 1 | 02 | Linux and the Developer Setup | [Lecture](course-content/week-01/lecture-02/lecture-content.md) · [Examples](course-content/week-01/lecture-02/practical-examples.md) · [Resources](course-content/week-01/lecture-02/resources.md) · Guides: [VMware](course-content/week-01/lecture-02/guides/vm.md), [Dual boot](course-content/week-01/lecture-02/guides/dual-boot.md), [Git](course-content/week-01/lecture-02/guides/git-basics.md) |
 | 2 | 03 | — | *Not yet published* |
 | 2 | 04 | — | *Not yet published* |
 | 3 | 05 | — | *Not yet published* |
@@ -103,17 +103,73 @@ Lectures are listed by week. A lecture's topic and links appear as soon as it is
 
 ## Practical Work and Final Project
 
-Practical tasks, labs, and final-project materials will appear here as they are released, each with its own
-instructions.
+Weekly tasks are listed here as they are released. Each task is in the `tasks/` folder of its week; labs and
+final-project materials will appear here when they are released, each with its own instructions. All times are Jordan
+time (Asia/Amman).
 
 <!-- practical-index:start -->
-*No practical materials have been published yet.*
+| Week | Task | Released | Deadline |
+|:---:|---|---|---|
+| [1](course-content/week-01/) | [Week 01 — Weekly Task](course-content/week-01/tasks/weekly-task.md) | Thursday 2026-12-24, 08:00 AM | Wednesday 2026-12-30, 12:00 PM |
 <!-- practical-index:end -->
+
+### Weekly task schedule
+
+| | |
+|---|---|
+| **Release** | Thursday, 08:00 AM |
+| **Deadline** | The following Wednesday, 12:00 PM |
+| **Time zone** | Jordan time (Asia/Amman) |
+| **Solutions** | Never published before the deadline. After the deadline, the course team may publish them. |
+
+### Submitting weekly tasks
+
+You work in **one public GitHub repository for the whole course** and submit each task on **Google Classroom**.
+
+**Your course repository**
+
+- **Name:** your full name in English, with the words separated by hyphens, for example `Ahmad-Ali`.
+- **Visibility:** Public.
+- **One repository for the whole course,** with one folder for each week: `week-01`, `week-02`, and so on. Do not
+  create a separate repository for each task.
+
+```text
+Ahmad-Ali/
+├── README.md        your full name, the course title, a short description, and links to your completed weeks
+├── week-01/
+│   ├── README.md    the task's results and evidence
+│   └── screenshots/ only when the task asks for screenshots
+└── week-02/
+```
+
+Create only the folders a task needs; for example, add a `code/` folder when a task asks for code.
+
+**The weekly README** (`week-XX/README.md`) contains the week number and the task title, the requirements you
+completed, short explanations with the commands or implementation details, links to the files you submit, the required
+screenshots and other evidence, and your validation results. Follow the task's deliverables: you do not need extra
+documentation.
+
+**To submit a task:**
+
+1. Create your course repository, named with your full name (first task only).
+2. Set its visibility to **Public**.
+3. Create the week's folder, for example `week-01`.
+4. Complete the task's requirements.
+5. Upload the required files and evidence to that folder.
+6. Use meaningful commit messages, such as `Add week 01 task results`.
+7. Open the folder's link in a private browser window, without signing in, and check that every file is visible.
+8. Before the deadline, submit the folder's link through the task's assignment on Google Classroom, for example
+   `https://github.com/<username>/Ahmad-Ali/tree/main/week-01`.
+
+**Your repository is public: anyone can read it.** Never upload passwords, access tokens, SSH private keys, API
+credentials, `.env` files that contain secrets, personal or confidential information, instructor-only materials,
+copies of restricted course content, or files you do not need, such as generated files or virtual machine images.
+Submit your own work, and only the evidence the task asks for.
 
 ## Repository Structure
 
-The `course-content/` folder holds the published lectures. The `practical/` folder is created when its first
-materials are published.
+The `course-content/` folder holds the published lectures and weekly tasks, by week. The `practical/` folder is created
+when its first materials are published.
 
 ```text
 Ros2-Training-Course/
@@ -126,15 +182,15 @@ Ros2-Training-Course/
 │       │   ├── practical-examples.md    worked examples
 │       │   ├── resources.md             references for the lecture
 │       │   └── media/                   images and diagrams
-│       └── lecture-02/
-│           ├── lecture-content.md       lecture and index of its learning materials
-│           ├── practical-examples.md    exercises, tasks, and solutions
-│           ├── resources.md             references for the lecture
-│           ├── guides/                  installation and Git guides
-│           ├── tasks/                   practice task
-│           ├── solutions/               reference solutions
-│           └── media/                   images and screenshots
-└── practical/                       practical tasks, labs, and projects
+│       ├── lecture-02/
+│       │   ├── lecture-content.md       lecture and index of its learning materials
+│       │   ├── practical-examples.md    exercises and worked examples
+│       │   ├── resources.md             references for the lecture
+│       │   ├── guides/                  VMware, dual boot, and Git guides
+│       │   └── media/                   images and screenshots
+│       └── tasks/
+│           └── weekly-task.md           the week's task
+└── practical/                       labs and final-project materials
 ```
 
 ## References

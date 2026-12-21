@@ -1,6 +1,6 @@
 # Git and GitHub Guide for Beginners
 
-[Course index](../../../../README.md#curriculum) · [Lecture content](../lecture-content.md) · [Practical examples](../practical-examples.md) · [Resources](../resources.md)
+[Course index](../../../../README.md#curriculum) · [Lecture content](../lecture-content.md) · [Practical examples](../practical-examples.md) · [Resources](../resources.md) · [Week 01 task](../../tasks/weekly-task.md)
 
 ## What is Git and GitHub?
 
@@ -419,4 +419,4 @@ After mastering these basics:
 
 ---
 
-[Course index](../../../../README.md#curriculum) · [Lecture content](../lecture-content.md) · [Practical examples](../practical-examples.md) · [Resources](../resources.md)
+[Course index](../../../../README.md#curriculum) · [Lecture content](../lecture-content.md) · [Practical examples](../practical-examples.md) · [Resources](../resources.md) · [Week 01 task](../../tasks/weekly-task.md)

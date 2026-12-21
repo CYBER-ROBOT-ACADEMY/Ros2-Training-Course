@@ -1,6 +1,6 @@
 # Ubuntu 24.04 Dual Boot Guide (Windows + Ubuntu)
 
-[Course index](../../../../README.md#curriculum) · [Lecture content](../lecture-content.md) · [Practical examples](../practical-examples.md) · [Resources](../resources.md)
+[Course index](../../../../README.md#curriculum) · [Lecture content](../lecture-content.md) · [Practical examples](../practical-examples.md) · [Resources](../resources.md) · [Week 01 task](../../tasks/weekly-task.md)
 
 > [!WARNING]
 > **Safety notes for this course (added to the original guide)**
@@ -13,7 +13,7 @@
 > - Work only in the unallocated space you create in section 4. Never delete or format the existing Windows
 >   partitions or the small EFI system partition that Windows Boot Manager uses.
 > - If you are unsure at any step, stop and ask your instructor, or use a virtual machine instead:
->   [VirtualBox guide](vm.md) or [VMware and Ubuntu Installation — Video Walkthrough](https://drive.google.com/drive/folders/1MpY06MgIxxAhx13vbqUw_ZD43AExQ-NG?usp=drive_link).
+>   [VMware Workstation Pro setup guide](vm.md).
 
 ## 1. Device Specifications (Recommended Minimum)
 
@@ -38,6 +38,11 @@ ROS2 + RViz will run properly. Gazebo works for light simulations only.
 1. Download Ubuntu ISO. from link https://ubuntu.com/download/desktop
 
 ![Download Ubuntu ISO](../media/dual-boot/download-ubuntu-iso.png)
+
+> **Course note:** https://ubuntu.com/download/desktop now offers a newer Ubuntu release first. This course uses Ubuntu
+> 24.04 LTS: download the file whose name contains `desktop-amd64` and ends in `.iso` from
+> [releases.ubuntu.com/24.04](https://releases.ubuntu.com/24.04/), and check it as the
+> [VMware guide, section 6](vm.md#6-ubuntu-2404-lts-iso-preparation-and-verification) shows.
 
 2. Install and open Rufus. from link https://rufus.ie
 
@@ -208,4 +213,4 @@ After reboot and removing flash drive, GRUB menu will appear:
 You can choose the desired OS at each startup.
 ---
 
-[Course index](../../../../README.md#curriculum) · [Lecture content](../lecture-content.md) · [Practical examples](../practical-examples.md) · [Resources](../resources.md)
+[Course index](../../../../README.md#curriculum) · [Lecture content](../lecture-content.md) · [Practical examples](../practical-examples.md) · [Resources](../resources.md) · [Week 01 task](../../tasks/weekly-task.md)

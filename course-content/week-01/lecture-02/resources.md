@@ -1,6 +1,6 @@
 # Lecture 02 — Linux and the developer setup: resources
 
-[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · [Practical examples](practical-examples.md) · **Resources**
+[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · [Practical examples](practical-examples.md) · **Resources** · [Week 01 task](../tasks/weekly-task.md)
 
 All references of Lecture 02 in one list, each link once. The lecture and its guides keep their own reference lists as
 well.
@@ -12,14 +12,17 @@ the site refused the automated check or did not answer; the link may still work 
 
 | Resource | Used for | Link status |
 |---|---|---|
-| [**VMware and Ubuntu Installation — Video Walkthrough**](https://drive.google.com/drive/folders/1MpY06MgIxxAhx13vbqUw_ZD43AExQ-NG?usp=drive_link) (Google Drive) | Screen recording by Khaled Al Ahmad, the lecturer of Lecture 02: VMware Workstation Pro, Ubuntu, VS Code, and Python. It covers VMware, not VirtualBox. The recording installs Ubuntu 22.04 (and shows Python 3.10); install Ubuntu 24.04 LTS (Python 3.12) instead | Opens without signing in; video playback not checked |
-| [Download Ubuntu Desktop](https://ubuntu.com/download/desktop) | The Ubuntu 24.04 LTS ISO for a dual boot or a virtual machine | Opens |
-| [Ubuntu 24.04 LTS (Noble Numbat) releases](https://releases.ubuntu.com/24.04/) | All Ubuntu 24.04 desktop ISO releases | Opens |
+| [Ubuntu 24.04 LTS — VMware Workstation Pro Setup Guide](guides/vm.md) | The course's guide for the virtual machine | — |
+| [**VMware and Ubuntu Installation — Video Walkthrough**](https://drive.google.com/drive/folders/1MpY06MgIxxAhx13vbqUw_ZD43AExQ-NG?usp=drive_link) (Google Drive) | Screen recording by Khaled Al Ahmad, the lecturer of Lecture 02: VMware Workstation Pro 17 on Windows, Ubuntu 22.04, VS Code, and Python. Install Ubuntu 24.04 LTS; [section 14 of the guide](guides/vm.md#14-video-walkthrough) lists where the video differs | Opens without signing in; video playback not checked |
+| [VMware Workstation Pro free downloads](https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro&freeDownloads=true) (Broadcom Support Portal) | The official download of VMware Workstation Pro; needs a free Broadcom account | Not confirmed (the portal refuses automated checks) |
+| [VMware Workstation Pro and Fusion](https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion) | The vendor's product page | Opens |
+| [Workstation Pro 26H2 release notes](https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/workstation-pro/26H2/release-notes/vmware-workstation-pro-26h2-release-notes.html) | The newest release (December 2026), its licence, and download | Opens |
+| [Workstation Pro processor requirements](https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/workstation-pro/26H2/using-vmware-workstation-pro/introduction-and-system-requirements/host-system-requirements-for-workstation-pro/processor-requirements-for-host-systems.html) | Which computers can run Workstation Pro | Opens |
+| [open-vm-tools](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/tools/13-1-0/vmware-tools-administration/introduction-to-vmware-tools/open-vm-tools.html) | VMware's guest tools for Ubuntu | Opens |
+| [Ubuntu 24.04 LTS (Noble Numbat) releases](https://releases.ubuntu.com/24.04/) | The Ubuntu 24.04 desktop ISO (`ubuntu-24.04.5.1-desktop-amd64.iso` in December 2026) and its `SHA256SUMS` file | Opens |
+| [How to verify your Ubuntu download](https://ubuntu.com/tutorials/how-to-verify-ubuntu) | Checking the ISO's checksum and signature | Opens |
+| [Download Ubuntu Desktop](https://ubuntu.com/download/desktop) | Ubuntu's main download page; it now offers a newer release first, so download 24.04 LTS from the releases page above | Opens |
 | [Rufus](https://rufus.ie) | Making the bootable USB drive for a dual boot ([dual boot guide](guides/dual-boot.md)) | Opens |
-| [VirtualBox downloads](https://www.virtualbox.org/wiki/Downloads) | Installing Oracle VirtualBox ([VirtualBox guide](guides/vm.md)) | Opens |
-| [VirtualBox user manual](https://www.virtualbox.org/manual/) | VirtualBox reference | Opens |
-| [VMware Fusion and Workstation](https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion) | The vendor's official page for VMware Workstation Pro | Opens |
-| [TechSpot — VMware Workstation Pro for Windows](https://www.techspot.com/downloads/189-vmware-workstation-for-windows.html) | The download used in the video: VMware Workstation Pro without a Broadcom account. TechSpot is a third-party download site, not the vendor | Not confirmed (automated check refused) |
 
 ## Ubuntu, Linux, and the terminal
 
@@ -53,7 +56,8 @@ Programming with Mosh, and Traversy Media; the workshop gives no links for them.
 | Resource | Used for | Link status |
 |---|---|---|
 | [Visual Studio Code](https://code.visualstudio.com/) | Downloading VS Code | Opens |
-| [Visual Studio Code on Linux](https://code.visualstudio.com/docs/setup/linux) | Installing VS Code on Ubuntu: the lecture installs the `.deb` package; the video uses `sudo snap install code --classic` | Opens |
+| [Visual Studio Code on Linux](https://code.visualstudio.com/docs/setup/linux) | Installing VS Code on Ubuntu: the lecture and the VMware guide install the `.deb` package; the video uses `sudo snap install code --classic` | Opens |
+| [Robotics Developer Environment](https://marketplace.visualstudio.com/items?itemName=Ranch-Hand-Robotics.rde-pack) | The VS Code extension pack that the publisher of the deprecated Microsoft ROS extension recommends instead | Opens |
 | [Python 3.12 documentation](https://docs.python.org/3.12/) | Python reference; Python 3.12 is the default in Ubuntu 24.04 | Opens |
 | [venv — Creation of virtual environments](https://docs.python.org/3.12/library/venv.html) | `python3-venv` and virtual environments | Opens |
 
@@ -77,12 +81,11 @@ ROS 2 is used from Unit 2; see the course note in the lecture before you install
 | [ROS Answers](https://answers.ros.org/) | ROS questions and answers | Opens |
 | [Ubuntu Forums](https://ubuntuforums.org) | Ubuntu community help | Not confirmed (the site could not be reached during the check) |
 
-The VirtualBox guide also recommends Stack Overflow, with the tags `ros2`, `ubuntu`, or `virtualbox`.
-
 ## Credits and license
 
-The lecture content, the three guides, the task, the reference solutions, and the screenshots come from the workshop
-*Linux Basics for ROS 2 Development*, developed by the Cyber Robot Team. The workshop's license notice, unchanged:
+The lecture content, the dual boot and Git guides, the task that is now the Week 01 weekly task, and the screenshots of
+the lecture and the dual boot guide come from the workshop *Linux Basics for ROS 2 Development*, developed by the Cyber
+Robot Team. The workshop's license notice, unchanged:
 
 ```text
 Apache License 2.0
@@ -103,9 +106,11 @@ limitations under the License.
 ```
 
 The lecture keeps the workshop's own [License](lecture-content.md#-license) and
-[Cyber Robot Team](lecture-content.md#-cyber-robot-team) sections. The VMware video walkthrough is a screen recording by
-Khaled Al Ahmad. The screenshots show the interfaces of third-party software, such as Windows, Ubuntu, Rufus, and the VS
-Code Marketplace; those products and their logos belong to their owners.
+[Cyber Robot Team](lecture-content.md#-cyber-robot-team) sections. The VMware Workstation Pro guide was written for this
+course from the workshop's virtual machine guide and from Khaled Al Ahmad's VMware material; its screenshots, in
+`media/vmware/`, come from his video walkthrough. The screenshots show the interfaces of third-party software, such as
+Windows, Ubuntu, VMware Workstation Pro, Rufus, and the VS Code Marketplace; those products and their logos belong to
+their owners.
 
 **Changes made for this course:**
 
@@ -116,9 +121,13 @@ Code Marketplace; those products and their logos belong to their owners.
   most of the lecture.
 - Notes added for this course are marked **Course note** or appear as safety notes in the dual boot guide; the original
   text is kept.
-- The VMware video walkthrough was added to the lecture, the VirtualBox guide, the dual boot guide, and this page.
-- The title of the task file was corrected from "Final Comprehensive Task — Solution" to "Final Comprehensive Task".
+- The workshop's virtual machine guide, written for Oracle VirtualBox, was replaced by a guide for VMware Workstation
+  Pro, written for the course and updated for current versions.
+- The VMware video walkthrough was added to the lecture, the VMware guide, and this page.
+- The workshop's *Final Comprehensive Task* became the [Week 01 weekly task](../tasks/weekly-task.md): its title was
+  corrected and its requirements kept, and the schedule, submission instructions, and a checklist were added.
+- The workshop's reference solutions are not published in this repository.
 
 ---
 
-[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · [Practical examples](practical-examples.md) · **Resources**
+[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · [Practical examples](practical-examples.md) · **Resources** · [Week 01 task](../tasks/weekly-task.md)

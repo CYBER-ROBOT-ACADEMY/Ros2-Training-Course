@@ -1,6 +1,6 @@
 # Lecture 02 — Linux and the developer setup: lecture content
 
-[Course index](../../../README.md#curriculum) · **Lecture content** · [Practical examples](practical-examples.md) · [Resources](resources.md)
+[Course index](../../../README.md#curriculum) · **Lecture content** · [Practical examples](practical-examples.md) · [Resources](resources.md) · [Week 01 task](../tasks/weekly-task.md)
 
 | | |
 |---|---|
@@ -19,19 +19,17 @@ course are marked **Course note**.
 
 ## Before this lecture: set up Ubuntu 24.04
 
-The material in this lecture uses Ubuntu 24.04 LTS. Choose **one** way to run it. You do not need both, and you need
-only one virtualization program.
+The material in this lecture uses Ubuntu 24.04 LTS. Choose **one** of these two ways to run it; you do not need both.
 
 | Option | Guide | What it covers |
 |---|---|---|
 | Dual boot: Ubuntu next to Windows on your laptop | [Dual boot guide](guides/dual-boot.md) | Windows + Ubuntu 24.04, installed from a USB drive made with Rufus |
-| Virtual machine with Oracle VirtualBox | [VirtualBox guide](guides/vm.md) | Ubuntu 24.04 in VirtualBox 7.0 or newer, step by step, with a troubleshooting matrix |
-| Virtual machine with VMware Workstation Pro | [**VMware and Ubuntu Installation — Video Walkthrough**](https://drive.google.com/drive/folders/1MpY06MgIxxAhx13vbqUw_ZD43AExQ-NG?usp=drive_link) (Google Drive) | VMware Workstation Pro on Windows, Ubuntu, VS Code, and Python |
+| Virtual machine with VMware Workstation Pro | [VMware Workstation Pro setup guide](guides/vm.md) · [**VMware and Ubuntu Installation — Video Walkthrough**](https://drive.google.com/drive/folders/1MpY06MgIxxAhx13vbqUw_ZD43AExQ-NG?usp=drive_link) (Google Drive) | Ubuntu 24.04 in a virtual machine on a Windows or Linux computer, with the development tools, checks, and troubleshooting |
 
 > [!NOTE]
-> The video walkthrough was recorded by Khaled Al Ahmad, the lecturer of Lecture 02. It covers **VMware Workstation
-> Pro**, not VirtualBox, so do not mix its steps with the VirtualBox guide. The recording installs Ubuntu 22.04: install
-> Ubuntu 24.04 LTS instead, as this lecture describes.
+> The video walkthrough was recorded by Khaled Al Ahmad, the lecturer of Lecture 02, with VMware Workstation Pro 17 and
+> Ubuntu 22.04. Install Ubuntu 24.04 LTS, as the written guide describes; where the video and the guide differ, follow
+> the guide.
 
 > [!WARNING]
 > A dual boot changes the partitions on your disk. Back up your files before you start, and read the safety notes at
@@ -44,18 +42,17 @@ Every file of this lecture, in one place:
 | Area | Material | What you find there |
 |---|---|---|
 | Environment setup | [Before this lecture: set up Ubuntu 24.04](#before-this-lecture-set-up-ubuntu-2404) · [Downloads & System Preparation](#downloads--system-preparation) | Which setup to choose, and the prerequisites |
-| VM installation video | [VMware and Ubuntu Installation — Video Walkthrough](https://drive.google.com/drive/folders/1MpY06MgIxxAhx13vbqUw_ZD43AExQ-NG?usp=drive_link) | VMware Workstation Pro, Ubuntu, VS Code, and Python |
-| VM installation guide | [Ubuntu 24.04 on VirtualBox](guides/vm.md) | Eight phases from the ISO download to a VM snapshot, with checklists |
+| VM installation guide | [Ubuntu 24.04 LTS — VMware Workstation Pro Setup Guide](guides/vm.md) | Requirements, VMware installation, the virtual machine, Ubuntu, the development tools, a validation checklist, and troubleshooting |
+| VM installation video | [VMware and Ubuntu Installation — Video Walkthrough](https://drive.google.com/drive/folders/1MpY06MgIxxAhx13vbqUw_ZD43AExQ-NG?usp=drive_link) | The VMware installation on video; the guide explains where it differs |
 | Dual boot installation guide | [Ubuntu 24.04 dual boot](guides/dual-boot.md) | Bootable USB, free space, Secure Boot, partitions, and GRUB |
 | Linux fundamentals | [Why Linux Is Fundamental for ROS 2](#why-linux-is-fundamental-for-ros-2) · [Linux Overview & Scope](#linux-overview--scope-of-this-course) · [Core Linux Environment Concepts](#core-linux-environment-concepts) · [Command Line Foundations](#command-line-foundations) | What Linux and Ubuntu are, the file system tree, and the terminal prompt |
 | Terminal and shell commands | [Terminal and Terminator](#choosing-your-command-line-environment) · [cd, ls, pwd](#cd-ls-pwd) · [mkdir, touch, echo, cat, nano](#mkdir-touch-echo-cat-nano) · [cp, mv, rm](#cp-mv-rm) · [Tree](#tree) · [Permissions](#permissions-concept-only) · [APT](#package-management-with-apt) · [Quick Reference](#quick-reference) | Every command of the lecture, with practice |
 | Developer setup | [The .bashrc File](#the-bashrc-file) · [VS Code Installation](#vs-code-installation) · [ROS 2 Jazzy Jalisco Installation](#ros-2-jazzy-jalisco-installation) · [Essential ROS 2 Packages](#essential-ros-2-packages-installation) | VS Code and its extensions, and the ROS 2 environment |
 | Git and GitHub | [Git and GitHub guide for beginners](guides/git-basics.md) | Git vs GitHub, the basic workflow, teamwork, and a mini practice task |
-| Practical examples | [Practical examples](practical-examples.md) | Every exercise, task, and solution, with commands and expected results |
+| Practical examples | [Practical examples](practical-examples.md) | Every exercise of the lecture, with commands and expected results |
 | Practice exercises | [Practical Practise](#practical-practise) · [Practical Practise 1](#practical-practise-1) · [Practical Practise 2](#practical-practise-2) | Hands-on exercises inside this lecture |
-| Task | [Final Comprehensive Task](tasks/final-comprehensive-task.md) | The final practical task of the workshop |
-| Reference solutions | [Practical Practise 1](solutions/practical-practise-1-solution.md) · [Practical Practise 2](solutions/practical-practise-2-solution.md) · [Final Comprehensive Task](solutions/final-comprehensive-task-solution.md) | Review a solution only after attempting the exercise yourself |
-| Troubleshooting | [Common Issues and Solutions](#common-issues-and-solutions) · [VirtualBox troubleshooting matrix](guides/vm.md#comprehensive-troubleshooting-matrix) · [Git troubleshooting](guides/git-basics.md#troubleshooting) | Common errors and their fixes |
+| Weekly task | [Week 01 — Weekly Task](../tasks/weekly-task.md) | The task of Week 01, its deadline, and how to submit it |
+| Troubleshooting | [Common Issues and Solutions](#common-issues-and-solutions) · [VMware troubleshooting](guides/vm.md#13-common-problems-and-troubleshooting) · [Git troubleshooting](guides/git-basics.md#troubleshooting) | Common errors and their fixes |
 | Additional resources | [Resources](resources.md) · [Resources in this lecture](#resources) | Documentation, cheat sheets, and community links |
 
 ---
@@ -147,7 +144,7 @@ Every file of this lecture, in one place:
 - [What's Next](#whats-next)
 - [Next Steps](#next-steps)
 - [📝 Tasks Index](#-tasks-index)
-  - [🎯 Final Comprehensive Task](#-final-comprehensive-task)
+  - [🎯 Week 01 — Weekly Task](#-week-01--weekly-task)
 - [Resources](#resources)
   - [Official Documentation](#official-documentation)
   - [Learning Resources](#learning-resources)
@@ -412,14 +409,13 @@ The terminal is NOT a backup tool. It's THE tool. When you SSH into a robot, the
 
 Follow the full setup guide here:
 
-➡️ [Ubuntu 24.04 VirtualBox Installation Guide](guides/vm.md)
+➡️ [Ubuntu 24.04 LTS — VMware Workstation Pro Setup Guide](guides/vm.md)
 
 ➡️ [**VMware and Ubuntu Installation — Video Walkthrough**](https://drive.google.com/drive/folders/1MpY06MgIxxAhx13vbqUw_ZD43AExQ-NG?usp=drive_link) (Google Drive)
 
-> **Course note:** the written guide covers **Oracle VirtualBox**; the video covers a different program,
-> **VMware Workstation Pro** on Windows, and then VS Code and Python. Choose one program and follow its guide or
-> video from start to finish; you do not need both. The recording installs Ubuntu 22.04: install Ubuntu 24.04
-> LTS instead, as this lecture describes.
+> **Course note:** the course's virtual machine guide uses **VMware Workstation Pro**. The video was recorded with
+> Workstation Pro 17 and Ubuntu 22.04: install Ubuntu 24.04 LTS, as the written guide describes, and follow the guide
+> where the two differ.
 
 ## 💽 Dual Boot Setup
 
@@ -1185,7 +1181,6 @@ Delete text then `Ctrl + O` → `Enter`
 
 - Adding `"This is the main project file"` to `main.txt`
 - Adding `'public class Hello {}'` to `Hello.java`
-[Practical Practise 1 Solution](solutions/practical-practise-1-solution.md)
 
 ---
 
@@ -1328,7 +1323,7 @@ Use `ls` to verify:
 - `notes` contains only `main.txt`
 - `code/java/Hello.java` still exists
 - `main.txt` still exists in the main directory
-[Practical Practise 2 Solution](solutions/practical-practise-2-solution.md)
+
 ---
 
 ## Tree
@@ -1583,15 +1578,15 @@ The next session will cover:
 
 ## 📝 Tasks Index
 
-All hands-on tasks for this workshop are organized inside the `tasks/` directory.
+The task of Week 01 is in the week's `tasks/` folder.
 
-### 🎯 Final Comprehensive Task
+### 🎯 Week 01 — Weekly Task
 
-- **[Final Comprehensive Task](tasks/final-comprehensive-task.md)**\
+- **[Week 01 — Weekly Task](../tasks/weekly-task.md)**\
   The main practical assignment that evaluates your understanding of Linux, ROS 2 environment setup, terminal usage, and system configuration.
 
-- **[Final Comprehensive Task Solution](solutions/final-comprehensive-task-solution.md)**\
-  The complete reference solution. Review it only after attempting the task yourself.
+> **Course note:** this task was the workshop's *Final Comprehensive Task*. It is now the weekly task of Week 01, with
+> its deadline and submission instructions. Solutions are not published before the deadline.
 
 
 
@@ -1647,4 +1642,4 @@ Focused on robotics education, ROS 2 development, and building real engineering 
 
 ---
 
-[Course index](../../../README.md#curriculum) · **Lecture content** · [Practical examples](practical-examples.md) · [Resources](resources.md)
+[Course index](../../../README.md#curriculum) · **Lecture content** · [Practical examples](practical-examples.md) · [Resources](resources.md) · [Week 01 task](../tasks/weekly-task.md)
