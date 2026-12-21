@@ -34,7 +34,7 @@ Check your work against the expected result of each exercise. Reference solution
 ## 1 · Open the terminal
 
 **Purpose:** confirm that you can reach the command line, the tool you use for the rest of the course.
-**Lecture section:** [Dual Boot Setup](lecture-content.md#-dual-boot-setup) (the terminal test at its end).
+**Lecture section:** [Dual Boot Setup](lecture-content.md#dual-boot-setup) (the terminal test at its end).
 **Prerequisites:** Ubuntu 24.04 installed.
 
 **Do:** press `Ctrl + Alt + T`, or open the application menu and search for "Terminal".

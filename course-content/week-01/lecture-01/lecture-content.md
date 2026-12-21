@@ -1,6 +1,6 @@
 # Lecture 01 — Robot fundamentals: lecture content
 
-[Course index](../../../README.md#curriculum) · **Lecture content** · [Practical examples](practical-examples.md) · [Resources](resources.md)
+[Course index](../../../README.md#curriculum) · **Lecture content** · [Practical examples](practical-examples.md) · [Resources](resources.md) · [Week 01 task](../tasks/weekly-task.md)
 
 ## 1. Lecture title and number
 
@@ -531,4 +531,4 @@ Before L02:
 
 ---
 
-[Course index](../../../README.md#curriculum) · **Lecture content** · [Practical examples](practical-examples.md) · [Resources](resources.md)
+[Course index](../../../README.md#curriculum) · **Lecture content** · [Practical examples](practical-examples.md) · [Resources](resources.md) · [Week 01 task](../tasks/weekly-task.md)

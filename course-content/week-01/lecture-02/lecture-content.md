@@ -8,12 +8,12 @@
 | **Week and lecture** | Week 01 · Lecture 02 of 20 |
 | **Unit** | U1 — Robotics Fundamentals, Linux and Python |
 | **Live lecture** | Wednesday 2026-12-23, 6:00–8:00 PM (Jordan time) |
-| **Source material** | *Linux Basics for ROS 2 Development*, a workshop by the Cyber Robot Team ([license](#-license)) |
+| **Source material** | *Linux Basics for ROS 2 Development*, a workshop by the Cyber Robot Team ([license](#license)) |
 
 Lecture 01 showed the robot system you will build. This lecture prepares the computer you will build it on: Ubuntu
-Linux, the terminal, files and folders, software installation with APT, and VS Code. It contains the complete original
-workshop, *Linux Basics for ROS 2 Development*, from [Table of Contents](#table-of-contents) onward. Notes added for this
-course are marked **Course note**.
+Linux, the terminal, files and folders, software installation with APT, and VS Code. It contains the workshop
+*Linux Basics for ROS 2 Development* from [Table of Contents](#table-of-contents) onward, with the changes listed in
+[Resources](resources.md#credits-and-license). Notes added for this course are marked **Course note**.
 
 ---
 
@@ -59,7 +59,7 @@ Every file of this lecture, in one place:
 
 ## Table of Contents
 
-- [Opening of This Repository](#opening-of-this-repository)
+- [Introduction](#introduction)
 - [Choosing Your Command Line Environment](#choosing-your-command-line-environment)
 - [Terminal](#terminal)
   - [What is Terminal?](#what-is-terminal)
@@ -80,8 +80,8 @@ Every file of this lecture, in one place:
   - [Course Scope](#course-scope)
 - [Downloads & System Preparation](#downloads--system-preparation)
   - [Prerequisites](#prerequisites)
-- [🖥 Virtual Machine Setup](#-virtual-machine-setup)
-- [💽 Dual Boot Setup](#-dual-boot-setup)
+- [Virtual Machine Setup](#virtual-machine-setup)
+- [Dual Boot Setup](#dual-boot-setup)
   - [ROS 2 Jazzy Jalisco Installation](#ros-2-jazzy-jalisco-installation)
 - [Essential ROS 2 Packages Installation](#essential-ros-2-packages-installation)
   - [Controllers + ros2_control](#controllers--ros2_control)
@@ -139,24 +139,22 @@ Every file of this lecture, in one place:
   - [Essential Linux Commands](#essential-linux-commands)
   - [Essential APT Commands](#essential-apt-commands-1)
 - [Common Issues and Solutions](#common-issues-and-solutions)
-- [Workshop Tips](#workshop-tips)
+- [Tips](#tips)
 - [Key Skills Summary](#key-skills-summary)
-- [What's Next](#whats-next)
 - [Next Steps](#next-steps)
-- [📝 Tasks Index](#-tasks-index)
-  - [🎯 Week 01 — Weekly Task](#-week-01--weekly-task)
+- [Tasks Index](#tasks-index)
+  - [Week 01 — Weekly Task](#week-01--weekly-task)
 - [Resources](#resources)
   - [Official Documentation](#official-documentation)
   - [Learning Resources](#learning-resources)
   - [Cheat Sheets](#cheat-sheets)
   - [Community](#community)
-- [📜 License](#-license)
-- [🤖 CYBER ROBOT TEAM](#-cyber-robot-team)
-  - [🚀 Keep Learning. Keep Building. Keep Innovating.](#-keep-learning-keep-building-keep-innovating)
+- [License](#license)
+- [Cyber Robot Team](#cyber-robot-team)
 
 ---
 
-## Opening of This Repository
+## Introduction
 
 Welcome! This course teaches you Linux skills needed for ROS 2 robotics. No prior experience required.
 
@@ -257,13 +255,13 @@ As you start working on multi-node ROS 2 systems, Terminator can significantly i
 
 Both tools run the same Linux and ROS 2 commands — the difference is only in productivity and window management.
 
-
 ---
 
 **Summary:**
 
-* **Terminal:** simplicity and foundation
-* **Terminator:** professionalism and higher productivity
+- **Terminal:** simplicity and foundation
+- **Terminator:** professionalism and higher productivity
+
 ## Why Linux Is Fundamental for ROS 2
 
 Let me explain why we're learning Linux to work with ROS 2.
@@ -385,6 +383,7 @@ The terminal is NOT a backup tool. It's THE tool. When you SSH into a robot, the
 
 **Why?** We're building foundations first. Walk before you run.
 
+> [!NOTE]
 > **Course note:** this lecture's materials also include a beginner's guide to Git and GitHub:
 > [guides/git-basics.md](guides/git-basics.md).
 
@@ -396,33 +395,35 @@ The terminal is NOT a backup tool. It's THE tool. When you SSH into a robot, the
 
 **Before starting, make sure you have:**
 
-- ✅ Ubuntu 24.04 LTS installed (VM or dual boot — doesn't matter which)
-- ✅ ROS 2 Jazzy Jalisco installed (we'll verify it later)
-- ✅ Internet connection working
-- ✅ Computer turned on and running
-- ✅ Can open a terminal
+- Ubuntu 24.04 LTS installed (VM or dual boot — doesn't matter which)
+- ROS 2 Jazzy Jalisco installed (we'll verify it later)
+- Internet connection working
+- Computer turned on and running
+- Can open a terminal
 
+> [!NOTE]
 > **Course note:** ROS 2 is not needed for the Linux exercises in this lecture. See the course note under
 > [ROS 2 Jazzy Jalisco Installation](#ros-2-jazzy-jalisco-installation).
 
-## 🖥 Virtual Machine Setup
+## Virtual Machine Setup
 
 Follow the full setup guide here:
 
-➡️ [Ubuntu 24.04 LTS — VMware Workstation Pro Setup Guide](guides/vm.md)
+- [Ubuntu 24.04 LTS — VMware Workstation Pro Setup Guide](guides/vm.md)
+- [**VMware and Ubuntu Installation — Video Walkthrough**](https://drive.google.com/drive/folders/1MpY06MgIxxAhx13vbqUw_ZD43AExQ-NG?usp=drive_link) (Google Drive)
 
-➡️ [**VMware and Ubuntu Installation — Video Walkthrough**](https://drive.google.com/drive/folders/1MpY06MgIxxAhx13vbqUw_ZD43AExQ-NG?usp=drive_link) (Google Drive)
-
+> [!NOTE]
 > **Course note:** the course's virtual machine guide uses **VMware Workstation Pro**. The video was recorded with
 > Workstation Pro 17 and Ubuntu 22.04: install Ubuntu 24.04 LTS, as the written guide describes, and follow the guide
 > where the two differ.
 
-## 💽 Dual Boot Setup
+## Dual Boot Setup
 
 Follow the full dual boot installation guide here:
 
-➡️ [Ubuntu 24.04 Dual Boot Installation Guide](guides/dual-boot.md)
+- [Ubuntu 24.04 Dual Boot Installation Guide](guides/dual-boot.md)
 
+> [!WARNING]
 > **Course note:** a dual boot changes the partitions on your disk. Back up your files before you start, and
 > read the safety notes at the top of the guide.
 
@@ -460,6 +461,7 @@ sudo apt update
 sudo apt upgrade
 ```
 
+> [!NOTE]
 > **Course note:** in this course you start to use ROS 2 in Unit 2; follow your instructor's guidance on when to
 > install it. Steps 2 and 3 of the installation, adding the ROS 2 package repository and installing the ROS 2
 > packages, are not included in this material: follow the official installation page linked above for them
@@ -616,6 +618,7 @@ ROS 2 requires environment variables before commands are available:
 - `PATH`: ROS 2 executable directories
 - `LD_LIBRARY_PATH`: ROS 2 shared libraries
 - Without these variables, commands like `ros2`, `colcon`, and `rviz2` will not be found.
+
 ## Setup ROS 2 Environment
 
 Run the following commands to automatically source ROS 2 Jazzy in every new terminal:
@@ -703,8 +706,6 @@ Search for "Visual Studio Code" and click it.
 
 ---
 
-
-
 ### Essential VS Code Extensions for ROS 2
 
 **These extensions supercharge VS Code for robotics.**
@@ -730,6 +731,7 @@ ROS 2 integration — launch file support, URDF previews.
 
 <img src="media/ros.png" width="600"/>
 
+> [!NOTE]
 > **Course note:** as the screenshot shows, the Marketplace now marks this extension as deprecated and
 > recommends the **Robotics Developer Environment** extension instead.
 
@@ -767,7 +769,6 @@ Highlights YAML config files used in ROS 2.
 Visualize and manage complex launch file systems.
 
 <img src="media/launchmap.png" width="600"/>
-
 
 ### Install Extensions Manually (Alternative)
 
@@ -821,8 +822,6 @@ Visualize and manage complex launch file systems.
 - `/opt/ros/jazzy/` = Where ROS 2 lives
 - `/usr/bin/` = Where commands like `python3` are
 
-
-
 ## Command Line Foundations
 
 ### Understanding the Terminal Prompt
@@ -865,6 +864,7 @@ Visualize and manage complex launch file systems.
 6. **Set parameters:** `ros2 param list`, `ros2 param set`
 
 **No GUI alternatives exist for most of these.** Terminal skills = robotics skills.
+
 ## Introduction to Command Lines Cheat Sheet & Folders
 
 ## Folder Structure on Linux System
@@ -1058,7 +1058,6 @@ echo "This is a note" > notes.txt
 cd ~/linux_practice
 echo "Linux is used for ROS 2 development" > notes.txt
 ```
-
 
 #### Displaying File Contents: `cat`
 
@@ -1314,7 +1313,8 @@ rm -r folder_name  # with warnings for it
 - Delete the copied `Hello.java` from the `notes` directory.
 - Delete `backup.sh` from the `notes` directory.
 
-> ⚠️ **Be careful:** Do not delete the original `Hello.java` inside `code/java`.
+> [!WARNING]
+> **Be careful:** Do not delete the original `Hello.java` inside `code/java`.
 
 ### Verification
 
@@ -1387,7 +1387,8 @@ ls -l
 - **Script execution** — Executable scripts need the execute (`x`) permission
 - **Security** — Prevents unauthorized access to robot control systems
 
-> Numeric notation and `chmod` usage are NOT covered in this session.
+> [!NOTE]
+> Numeric notation and `chmod` usage are NOT covered in this lecture.
 
 ---
 
@@ -1420,8 +1421,6 @@ This installs newer versions of currently installed packages.
 ```bash
 sudo apt install <package-name>
 ```
-
-
 
 ## Quick Reference
 
@@ -1462,7 +1461,6 @@ apt show [pkg]             # Show package information
 apt list --installed       # List installed packages
 ```
 
-
 ---
 
 ## Common Issues and Solutions
@@ -1480,17 +1478,13 @@ apt list --installed       # List installed packages
 
 ---
 
-## Workshop Tips
+## Tips
 
-- **Tab completion**: Autocomplete file/directory names to prevent typos
+- **Tab completion**: Autocomplete file/directory names to prevent typos and save time
 - **Check location**: Run `pwd` to confirm correct directory before executing commands
 - **Verify output**: Check command output to ensure operation succeeded
 - **Read errors**: Error messages explain what went wrong and how to fix it
 - **Practice regularly**: Terminal skills improve with consistent practice
-- Some tasks may be completed outside of the session
-- TAB completion prevents typing errors and saves time
-- `pwd` confirms your current location before executing commands
-- Always verify the output of a command before proceeding
 
 ---
 
@@ -1499,6 +1493,7 @@ apt list --installed       # List installed packages
 Upon completion, you will be able to:
 
 - Navigate file system (`cd`, `ls`, `pwd`)
+- Understand the Linux file system structure
 - Create and organize files/directories (`touch`, `mkdir`, `cp`, `mv`)
 - Edit files (`nano`)
 - Manage file permissions (`chmod`)
@@ -1508,57 +1503,18 @@ Upon completion, you will be able to:
 - Verify ROS 2 installation and run basic commands
 - Inspect nodes and topics using `ros2` CLI tools
 
-By the end of this session, you should be able to:
-
-- Navigate the file system using `cd`, `ls`, and `pwd`
-- Create files and directories using `touch` and `mkdir`
-- Organize files using `cp` and `mv`
-- Install software using APT
-- Use VS Code as a code editor
-
 ---
 
-## What's Next
-
-**Next session topics:**
-
-- ROS 2 concepts: nodes, topics, messages, services
-- Creating your first ROS 2 package
-- Writing publisher and subscriber nodes
-- Understanding ROS 2 computational graph
-- Launching multiple nodes with launch files
-
-**Prerequisites:**
-
-- All tasks in this session completed
-- VS Code configured with extensions
-- ROS 2 environment sourced automatically
-- Turtlesim successfully tested
-
-The next session will cover:
-
-- ROS 2 environment sourcing
-- ROS 2 concepts (nodes, topics, messages)
-- Creating ROS 2 packages
-- Writing ROS 2 nodes
-
-> Ensure all tasks in this session are completed before proceeding.
-
----
 ## Next Steps
 
-**Congratulations! You've built your foundation.**
+**Before you continue, make sure that:**
 
-**Here's what you can do now:**
-- ✅ Navigate Linux with the terminal
-- ✅ Install software packages with APT
-- ✅ Edit files with nano
-- ✅ Use VS Code with ROS 2 extensions
-- ✅ Activate ROS 2 automatically in every terminal
-- ✅ Understand Linux file system structure
-- ✅ Run basic ROS 2 commands
+- All exercises in this lecture are completed
+- VS Code is configured with extensions
+- After you install ROS 2: the ROS 2 environment is sourced automatically and Turtlesim runs
 
 **Where to go from here:**
+
 - Create your first ROS 2 package
 - Learn `colcon build` workflow
 - Write Python nodes (publishers and subscribers)
@@ -1568,29 +1524,20 @@ The next session will cover:
 
 **Remember:** You just learned the essentials. Everything else builds on this foundation.
 
-**Keep practicing. You're ready for real ROS 2 development!**
-
-
-
-
-
 ---
 
-## 📝 Tasks Index
+## Tasks Index
 
 The task of Week 01 is in the week's `tasks/` folder.
 
-### 🎯 Week 01 — Weekly Task
+### Week 01 — Weekly Task
 
 - **[Week 01 — Weekly Task](../tasks/weekly-task.md)**\
   The main practical assignment that evaluates your understanding of Linux, ROS 2 environment setup, terminal usage, and system configuration.
 
+> [!NOTE]
 > **Course note:** this task was the workshop's *Final Comprehensive Task*. It is now the weekly task of Week 01, with
 > its deadline and submission instructions. Solutions are not published before the deadline.
-
-
-
-Make sure you complete the task before moving to the next workshop.
 
 ---
 
@@ -1616,11 +1563,11 @@ Make sure you complete the task before moving to the next workshop.
 ### Community
 
 - [ROS Discourse](https://discourse.ros.org/)
-- [ROS Answers](https://answers.ros.org/)
+- [Robotics Stack Exchange](https://robotics.stackexchange.com/) (it replaced ROS Answers, now a [read-only archive](https://answers.ros.org/))
 
 ---
 
-## 📜 License
+## License
 
 This course material is provided for **educational purposes only**.\
 You are welcome to use it for learning, teaching, and academic activities.
@@ -1629,16 +1576,12 @@ For commercial use or redistribution, please contact the authors.
 
 ---
 
-## 🤖 CYBER ROBOT TEAM
+## Cyber Robot Team
 
 Developed and maintained by **Cyber Robot Team**\
 Focused on robotics education, ROS 2 development, and building real engineering skills.
 
----
-
-### 🚀 Keep Learning. Keep Building. Keep Innovating.
-
-**Now go build robots. 🤖**
+**Keep Learning. Keep Building. Keep Innovating.**
 
 ---
 

@@ -652,7 +652,7 @@ reference wherever they differ.
 
 ---
 
-<sub>Written for this course from the VirtualBox guide of the workshop *Linux Basics for ROS 2 Development* by the Cyber
+<sub>Written for this course from the virtual machine guide of the workshop *Linux Basics for ROS 2 Development* by the Cyber
 Robot Team (Apache License 2.0; see the [resources](../resources.md#credits-and-license)) and from the VMware material
 and screenshots of Khaled Al Ahmad's video walkthrough. Changed for this course: rewritten for VMware Workstation Pro,
 shortened, and updated for the current versions of VMware, Ubuntu 24.04, and the development tools.</sub>

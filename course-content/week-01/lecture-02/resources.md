@@ -78,8 +78,8 @@ ROS 2 is used from Unit 2; see the course note in the lecture before you install
 | Resource | Used for | Link status |
 |---|---|---|
 | [ROS Discourse](https://discourse.ros.org/) | The ROS community forum | Opens (now redirects to discourse.openrobotics.org) |
-| [ROS Answers](https://answers.ros.org/) | ROS questions and answers | Opens |
-| [Ubuntu Forums](https://ubuntuforums.org) | Ubuntu community help | Not confirmed (the site could not be reached during the check) |
+| [Robotics Stack Exchange](https://robotics.stackexchange.com/) | ROS questions and answers; it replaced ROS Answers, whose old questions are kept in a [read-only archive](https://answers.ros.org/) | Not confirmed (the site refused the automated check; the ROS Answers archive links to it) |
+| [Ubuntu Discourse](https://discourse.ubuntu.com/) | Ubuntu community help; it replaced the Ubuntu Forums, which were shut down | Opens |
 
 ## Credits and license
 
@@ -105,8 +105,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-The lecture keeps the workshop's own [License](lecture-content.md#-license) and
-[Cyber Robot Team](lecture-content.md#-cyber-robot-team) sections. The VMware Workstation Pro guide was written for this
+The lecture keeps the workshop's own [License](lecture-content.md#license) and
+[Cyber Robot Team](lecture-content.md#cyber-robot-team) sections. The VMware Workstation Pro guide was written for this
 course from the workshop's virtual machine guide and from Khaled Al Ahmad's VMware material; its screenshots, in
 `media/vmware/`, come from his video walkthrough. The screenshots show the interfaces of third-party software, such as
 Windows, Ubuntu, VMware Workstation Pro, Rufus, and the VS Code Marketplace; those products and their logos belong to
@@ -121,6 +121,9 @@ their owners.
   most of the lecture.
 - Notes added for this course are marked **Course note** or appear as safety notes in the dual boot guide; the original
   text is kept.
+- Decorative emojis, repeated lists, and references to the workshop's sessions were removed from the lecture. Notes
+  and warnings use GitHub alerts, the dual boot guide links to the Ubuntu 24.04 release page, and links to retired
+  community sites point to the sites that replaced them.
 - The workshop's virtual machine guide, written for Oracle VirtualBox, was replaced by a guide for VMware Workstation
   Pro, written for the course and updated for current versions.
 - The VMware video walkthrough was added to the lecture, the VMware guide, and this page.

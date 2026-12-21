@@ -403,8 +403,6 @@ When stuck:
 3. **Search on Stack Overflow** – Most Git questions are already answered
 4. **Ask your instructor or TA** – They understand the course context
 
-
-
 ## Next Steps
 
 After mastering these basics:

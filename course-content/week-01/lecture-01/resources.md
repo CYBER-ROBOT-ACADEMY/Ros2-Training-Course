@@ -1,6 +1,6 @@
 # Lecture 01 — Robot fundamentals: resources
 
-[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · [Practical examples](practical-examples.md) · **Resources**
+[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · [Practical examples](practical-examples.md) · **Resources** · [Week 01 task](../tasks/weekly-task.md)
 
 ## Official documentation
 
@@ -77,4 +77,4 @@ This lecture is adapted from the L01 workshop prepared by Majd Hammad.
 
 ---
 
-[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · [Practical examples](practical-examples.md) · **Resources**
+[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · [Practical examples](practical-examples.md) · **Resources** · [Week 01 task](../tasks/weekly-task.md)

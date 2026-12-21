@@ -29,9 +29,9 @@ ROS2 + RViz will run properly. Gazebo works for light simulations only.
 
 ## 2. Requirements
 
-* 8 GB USB flash drive
-* Rufus: **https://rufus.ie**
-* Ubuntu 24.04 ISO: **https://ubuntu.com/download/desktop**
+- 8 GB USB flash drive
+- Rufus: **https://rufus.ie**
+- Ubuntu 24.04 ISO: **https://releases.ubuntu.com/24.04/**
 
 ## 3. Create Bootable USB
 
@@ -39,6 +39,7 @@ ROS2 + RViz will run properly. Gazebo works for light simulations only.
 
 ![Download Ubuntu ISO](../media/dual-boot/download-ubuntu-iso.png)
 
+> [!NOTE]
 > **Course note:** https://ubuntu.com/download/desktop now offers a newer Ubuntu release first. This course uses Ubuntu
 > 24.04 LTS: download the file whose name contains `desktop-amd64` and ends in `.iso` from
 > [releases.ubuntu.com/24.04](https://releases.ubuntu.com/24.04/), and check it as the
@@ -64,11 +65,9 @@ ROS2 + RViz will run properly. Gazebo works for light simulations only.
 
 ![Install Rufus5](../media/dual-boot/install-rufus-5.png)
 
-
 **Note:** After this step, the USB cannot be used for storage until formatted again.
 
 ## 4. Create Free Space in Windows
-
 
 1. Right-click Windows icon
 
@@ -82,7 +81,6 @@ ROS2 + RViz will run properly. Gazebo works for light simulations only.
 
 5. Enter size in MB
 
-
 **Recommended:** 100000 MB (~100 GB)
 
 ![Create Free Space in Windows2](../media/dual-boot/create-free-space-in-windows-2.png)
@@ -93,6 +91,7 @@ You should see Unallocated Space after shrinking.
 
 ## 5. Disable Secure Boot
 
+> [!NOTE]
 > **Course note:** Ubuntu 24.04 can also be installed with Secure Boot on; this guide turns it off, as the original
 > workshop did. If your drive uses BitLocker, read the safety notes at the top of this guide first.
 
@@ -137,7 +136,6 @@ Return to Windows and confirm Secure Boot is Off.
 
 Restart and repeatedly press the corresponding key.
 
-
 ## 7. Install Ubuntu
 
 1. Select USB from Boot Menu.
@@ -159,11 +157,10 @@ Restart and repeatedly press the corresponding key.
 
 ![Install Ubuntu7](../media/dual-boot/install-ubuntu-7.png)
 
-
-
 3. Select Something Else (Manual Partitioning).
 4. Use only the Unallocated Space.
 
+> [!NOTE]
 > **Course note:** in the Ubuntu 24.04 installer this option is named **Manual installation**, as the screenshots
 > show.
 
@@ -177,13 +174,11 @@ You need three partitions:
 | / (root) | Primary | ext4 | 60–70% of free space |
 | /home | Logical | ext4 | Remaining space |
 
-
 ![Install Ubuntu8](../media/dual-boot/install-ubuntu-8.png)
 
 ![Install Ubuntu9](../media/dual-boot/install-ubuntu-9.png)
 
 ![Install Ubuntu10](../media/dual-boot/install-ubuntu-10.png)
-
 
 **Example (100GB Free Space)**
 
@@ -195,6 +190,7 @@ You need three partitions:
 
 Bootloader installation device: main disk (usually /dev/sda).
 
+> [!NOTE]
 > **Course note:** on laptops with an NVMe SSD, the main disk is usually named `/dev/nvme0n1` instead of
 > `/dev/sda`. On computers that start with UEFI and use a GPT disk, partitions are not marked Primary or Logical:
 > create the same mount points and sizes, and leave the existing EFI system partition unformatted.
@@ -206,11 +202,11 @@ Bootloader installation device: main disk (usually /dev/sda).
 ## 9. After Installation
 
 After reboot and removing flash drive, GRUB menu will appear:
-* Ubuntu
-* Windows Boot Manager
-
+- Ubuntu
+- Windows Boot Manager
 
 You can choose the desired OS at each startup.
+
 ---
 
 [Course index](../../../../README.md#curriculum) · [Lecture content](../lecture-content.md) · [Practical examples](../practical-examples.md) · [Resources](../resources.md) · [Week 01 task](../../tasks/weekly-task.md)

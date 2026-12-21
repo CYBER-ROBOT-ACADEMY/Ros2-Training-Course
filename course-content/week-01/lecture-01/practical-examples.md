@@ -1,6 +1,6 @@
 # Lecture 01 — Robot fundamentals: practical examples
 
-[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · **Practical examples** · [Resources](resources.md)
+[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · **Practical examples** · [Resources](resources.md) · [Week 01 task](../tasks/weekly-task.md)
 
 Trainees write no code in this lecture. These examples are observation and reasoning activities; each has an expected
 result and a way to check it. Examples 1–3 are done in the lecture; Example 4 is optional reading.
@@ -159,4 +159,4 @@ freedoms (because J = N − 1); a different answer means N or J was miscounted.
 
 ---
 
-[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · **Practical examples** · [Resources](resources.md)
+[Course index](../../../README.md#curriculum) · [Lecture content](lecture-content.md) · **Practical examples** · [Resources](resources.md) · [Week 01 task](../tasks/weekly-task.md)
