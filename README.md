@@ -79,7 +79,7 @@ Lectures are listed by week. A lecture's topic and links appear as soon as it is
 <!-- curriculum-index:start -->
 | Week | Lecture | Topic | Materials |
 |:---:|:---:|---|---|
-| 1 | 01 | — | *Not yet published* |
+| 1 | 01 | Robot Fundamentals | [Lecture](course-content/week-01/lecture-01/lecture-content.md) · [Examples](course-content/week-01/lecture-01/practical-examples.md) · [Resources](course-content/week-01/lecture-01/resources.md) |
 | 1 | 02 | — | *Not yet published* |
 | 2 | 03 | — | *Not yet published* |
 | 2 | 04 | — | *Not yet published* |
@@ -112,8 +112,8 @@ instructions.
 
 ## Repository Structure
 
-The repository currently contains this README and the course branding. The `course-content/` and `practical/` folders
-are created when their first materials are published.
+The `course-content/` folder holds the published lectures. The `practical/` folder is created when its first
+materials are published.
 
 ```text
 Ros2-Training-Course/
