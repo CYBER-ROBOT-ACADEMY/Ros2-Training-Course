@@ -80,7 +80,7 @@ Lectures are listed by week. A lecture's topic and links appear as soon as it is
 | Week | Lecture | Topic | Materials |
 |:---:|:---:|---|---|
 | 1 | 01 | Robot Fundamentals | [Lecture](course-content/week-01/lecture-01/lecture-content.md) · [Examples](course-content/week-01/lecture-01/practical-examples.md) · [Resources](course-content/week-01/lecture-01/resources.md) |
-| 1 | 02 | — | *Not yet published* |
+| 1 | 02 | Linux and the Developer Setup | [Lecture](course-content/week-01/lecture-02/lecture-content.md) · [Examples](course-content/week-01/lecture-02/practical-examples.md) · [Resources](course-content/week-01/lecture-02/resources.md) |
 | 2 | 03 | — | *Not yet published* |
 | 2 | 04 | — | *Not yet published* |
 | 3 | 05 | — | *Not yet published* |
@@ -121,12 +121,19 @@ Ros2-Training-Course/
 ├── assets/                          course branding
 ├── course-content/                  lecture materials, by week and lecture
 │   └── week-01/
-│       └── lecture-01/
-│           ├── lecture-content.md       lecture explanation
-│           ├── practical-examples.md    worked examples
+│       ├── lecture-01/
+│       │   ├── lecture-content.md       lecture explanation
+│       │   ├── practical-examples.md    worked examples
+│       │   ├── resources.md             references for the lecture
+│       │   └── media/                   images and diagrams
+│       └── lecture-02/
+│           ├── lecture-content.md       lecture and index of its learning materials
+│           ├── practical-examples.md    exercises, tasks, and solutions
 │           ├── resources.md             references for the lecture
-│           ├── media/                   images and diagrams
-│           └── <code folder>/           runnable code and ROS 2 packages
+│           ├── guides/                  installation and Git guides
+│           ├── tasks/                   practice task
+│           ├── solutions/               reference solutions
+│           └── media/                   images and screenshots
 └── practical/                       practical tasks, labs, and projects
 ```
 
