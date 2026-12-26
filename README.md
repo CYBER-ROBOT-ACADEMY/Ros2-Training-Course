@@ -81,7 +81,7 @@ Lectures are listed by week. A lecture's topic and links appear as soon as it is
 |:---:|:---:|---|---|
 | 1 | 01 | Robot Fundamentals | [Lecture](course-content/week-01/lecture-01/lecture-content.md) · [Examples](course-content/week-01/lecture-01/practical-examples.md) · [Resources](course-content/week-01/lecture-01/resources.md) |
 | 1 | 02 | Linux and the Developer Setup | [Lecture](course-content/week-01/lecture-02/lecture-content.md) · [Examples](course-content/week-01/lecture-02/practical-examples.md) · [Resources](course-content/week-01/lecture-02/resources.md) · Guides: [VMware](course-content/week-01/lecture-02/guides/vm.md), [Dual boot](course-content/week-01/lecture-02/guides/dual-boot.md), [Git](course-content/week-01/lecture-02/guides/git-basics.md) |
-| 2 | 03 | — | *Not yet published* |
+| 2 | 03 | Python for Robotics (Part 1) | [Lecture](course-content/week-02/lecture-03/lecture-content.md) · [Examples](course-content/week-02/lecture-03/practical-examples.md) · [Resources](course-content/week-02/lecture-03/resources.md) · Code: [Notebook](course-content/week-02/lecture-03/code/Python_Robotics_Tutorial.ipynb), [Programs](course-content/week-02/lecture-03/code/examples/) |
 | 2 | 04 | — | *Not yet published* |
 | 3 | 05 | — | *Not yet published* |
 | 3 | 06 | — | *Not yet published* |
@@ -176,20 +176,27 @@ Ros2-Training-Course/
 ├── README.md                        course overview and curriculum index
 ├── assets/                          course branding
 ├── course-content/                  lecture materials, by week and lecture
-│   └── week-01/
-│       ├── lecture-01/
-│       │   ├── lecture-content.md       lecture explanation
-│       │   ├── practical-examples.md    worked examples
-│       │   ├── resources.md             references for the lecture
-│       │   └── media/                   images and diagrams
-│       ├── lecture-02/
-│       │   ├── lecture-content.md       lecture and index of its learning materials
-│       │   ├── practical-examples.md    exercises and worked examples
-│       │   ├── resources.md             references for the lecture
-│       │   ├── guides/                  VMware, dual boot, and Git guides
-│       │   └── media/                   images and screenshots
-│       └── tasks/
-│           └── weekly-task.md           the week's task
+│   ├── week-01/
+│   │   ├── lecture-01/
+│   │   │   ├── lecture-content.md       lecture explanation
+│   │   │   ├── practical-examples.md    worked examples
+│   │   │   ├── resources.md             references for the lecture
+│   │   │   └── media/                   images and diagrams
+│   │   ├── lecture-02/
+│   │   │   ├── lecture-content.md       lecture and index of its learning materials
+│   │   │   ├── practical-examples.md    exercises and worked examples
+│   │   │   ├── resources.md             references for the lecture
+│   │   │   ├── guides/                  VMware, dual boot, and Git guides
+│   │   │   └── media/                   images and screenshots
+│   │   └── tasks/
+│   │       └── weekly-task.md           the week's task
+│   └── week-02/
+│       └── lecture-03/
+│           ├── lecture-content.md       lecture and index of its learning materials
+│           ├── practical-examples.md    worked examples with expected outputs
+│           ├── resources.md             references and credits for the lecture
+│           ├── code/                    notebook, example programs, and robot system code
+│           └── media/                   images
 └── practical/                       labs and final-project materials
 ```
 
