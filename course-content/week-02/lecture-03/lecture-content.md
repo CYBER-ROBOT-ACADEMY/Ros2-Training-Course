@@ -131,7 +131,7 @@ Python is one of the most widely used programming languages due to its simplicit
 
 ---
 ## install the jupyter extention
-![Diagram](media/jupyter-extension.png)
+![The Jupyter extension by Microsoft in the VS Code Marketplace](media/jupyter-extension.png)
 
 ##  Step 1 — Make sure Python is installed
 
@@ -234,7 +234,7 @@ A **variable** is like a container that stores data. It can be a number, a text,
 
 ### Variable Naming Rules
 
-[Diagram](https://github.com/cyber-ai-dep/ROS2-Basics/blob/dev/assets/images/fundamentals/variableNaming2.jpg)
+![Python variable naming tips: a name starts with a letter or an underscore, contains only letters, digits, and underscores, is case-sensitive, and is not a reserved word](https://github.com/cyber-ai-dep/ROS2-Basics/raw/dev/assets/images/fundamentals/variableNaming2.jpg)
 
 
 - Must start with a letter or `_`
@@ -425,7 +425,7 @@ print(robot_name == "ATLAS")  # True
 print(robot_name == "atlas")  # False (case-sensitive)
 ```
 
-[Diagram](https://github.com/cyber-ai-dep/ROS2-Basics/blob/dev/assets/images/fundamentals/type_conversion_in_python_3.webp)
+![Data type conversion examples: int(), float(), and str() applied to numbers and strings, with their results and errors](https://github.com/cyber-ai-dep/ROS2-Basics/raw/dev/assets/images/fundamentals/type_conversion_in_python_3.webp)
 
 
 ### Logical Operators
@@ -604,7 +604,7 @@ By the end of this section, learners will be able to:
 A **list** is a data structure that allows you to store **multiple values in one variable**. Lists are very flexible and can store numbers, strings, or even other lists.
 Lists are created using **square brackets** `[]`, and items are separated by commas.
 
-[Diagram](https://github.com/cyber-ai-dep/ROS2-Basics/blob/dev/assets/images/fundamentals/python-list.jpg)
+![List in Python: a list of four items with the indexes 0 to 3; a list is ordered, changeable, and heterogeneous, and allows duplicates](https://github.com/cyber-ai-dep/ROS2-Basics/raw/dev/assets/images/fundamentals/python-list.jpg)
 
 ### Creating a List
 
@@ -720,7 +720,7 @@ Tuples are very similar to lists, but there is one **important difference**:
 Tuples are created using **parentheses** `()` instead of square brackets.
 
 
-[Diagram](https://github.com/cyber-ai-dep/ROS2-Basics/blob/dev/assets/images/fundamentals/python-tuple.jpg)
+![Tuples in Python: a tuple of four items with the indexes 0 to 3; a tuple is ordered, unchangeable, and heterogeneous, and allows duplicates](https://github.com/cyber-ai-dep/ROS2-Basics/raw/dev/assets/images/fundamentals/python-tuple.jpg)
 
 
 
@@ -775,7 +775,7 @@ Another important data type in Python is the **dictionary**.
 A **dictionary** stores data in **key–value pairs**.
 Instead of accessing values by index (like lists and tuples), we access them using a **key**.
 
-[Diagram](https://github.com/cyber-ai-dep/ROS2-Basics/blob/dev/assets/images/fundamentals/dictionaries-in-python.jpg)
+![Dictionary in Python: key-value pairs whose values are read by their keys; keys are unique and a dictionary can be changed](https://github.com/cyber-ai-dep/ROS2-Basics/raw/dev/assets/images/fundamentals/dictionaries-in-python.jpg)
 
 ### Key Concepts
 
@@ -898,7 +898,7 @@ They let the code **choose different actions** depending on whether a condition 
 The most common conditional statement is the **if statement**.
 
 
-[Diagram](https://github.com/cyber-ai-dep/ROS2-Basics/blob/dev/assets/images/fundamentals/python_Indentation.jpg)
+![Indentation in an if-elif-else statement: each condition line ends with a colon, and its code block is indented by 4 spaces](https://github.com/cyber-ai-dep/ROS2-Basics/raw/dev/assets/images/fundamentals/python_Indentation.jpg)
 
 
 ### Basic Syntax
@@ -1018,7 +1018,7 @@ A **loop** is a structure that repeats a block of code multiple times.
 A **while loop** is used to repeatedly execute a block of code **as long as a condition remains true**.
 
 
-[Diagram](https://github.com/cyber-ai-dep/ROS2-Basics/blob/dev/assets/images/fundamentals/while-loop-in-python.png)
+![Python while loop syntax: the condition, the indented loop body, and the optional else block](https://github.com/cyber-ai-dep/ROS2-Basics/raw/dev/assets/images/fundamentals/while-loop-in-python.png)
 
 
 ### Basic Syntax
@@ -1067,7 +1067,7 @@ This example shows how the loop continues **until a condition changes**.
 A **for loop** is used to iterate over a **sequence** (string, list, range, etc.).
 
 
-[Diagram](https://github.com/cyber-ai-dep/ROS2-Basics/blob/dev/assets/images/fundamentals/for-loopp.png)
+![Python for loop syntax: iterating over a sequence, the indented loop body, and the optional else block](https://github.com/cyber-ai-dep/ROS2-Basics/raw/dev/assets/images/fundamentals/for-loopp.png)
 
 
 ### Basic Syntax
@@ -1120,7 +1120,7 @@ Here:
 
 The `range()` function generates a sequence of numbers.
 
-[Diagram](https://github.com/cyber-ai-dep/ROS2-Basics/blob/dev/assets/images/fundamentals/for-loop-range.png)
+![for i in range(5): the loop variable takes the values 0 to 4, one in each iteration](https://github.com/cyber-ai-dep/ROS2-Basics/raw/dev/assets/images/fundamentals/for-loop-range.png)
 
 ### Simple Range Loop
 
@@ -1283,7 +1283,7 @@ In robotics software, **functions are the backbone of the system**.
 Every robot action—moving, sensing, checking safety, making decisions—is usually implemented as a function.
 
 
-[Diagram](https://github.com/cyber-ai-dep/ROS2-Basics/blob/dev/assets/images/fundamentals/parameter%26arguments.png)
+![Parameters and arguments: a is the parameter in the definition of calculate(a), and n is the argument in the call calculate(n)](https://github.com/cyber-ai-dep/ROS2-Basics/raw/dev/assets/images/fundamentals/parameter%26arguments.png)
 
 
 
@@ -1569,7 +1569,7 @@ Multiple objects can be created from the same class, and:
 - each object has its **own attribute values**
 
 
-[Diagram](https://github.com/cyber-ai-dep/ROS2-Basics/blob/dev/assets/images/fundamentals/class_method%20(1).png)
+![Parts of a class: class variables, a constructor that initializes instance variables, and a class method that uses cls to read and change class variables](https://github.com/cyber-ai-dep/ROS2-Basics/raw/dev/assets/images/fundamentals/class_method%20(1).png)
 
 ------------------------------------------------------------------------
 

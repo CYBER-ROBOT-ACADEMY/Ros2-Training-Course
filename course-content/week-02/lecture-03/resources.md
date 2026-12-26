@@ -98,13 +98,18 @@ limitations under the License.
 **Modifications:** in the lecture content, the original text follows *Python and C++ in ROS 2* as written, with these
 changes: emoji were removed; four Markdown errors that changed what readers see were repaired (a code block left open,
 an escaped code block, escaped inline code, and stray backslashes in a list); the links of its table of contents point
-to its headings; and eleven diagrams that the original shows from other websites are linked instead of shown, because
-permission to reuse them is not recorded. In the notebook, the solution of the hands-on exercise, links to images on a
-local computer, and emoji were removed, a few text errors were corrected, and the module examples save their files with
-`%%writefile`. In `code/robot_system/`, emoji were removed from the messages of `classes/robot_class.py`; the other
-files are unchanged. *Python and C++ in ROS 2*, the practice programs in `code/examples/`, and the practical examples
-were written for this course. The screenshot shows the VS Code Marketplace; VS Code, Jupyter, and the other products
-named in this lecture belong to their owners.
+to its headings; and its images have descriptive alternative text. In the notebook, the solution of the hands-on
+exercise, links to images on a local computer, and emoji were removed, a few text errors were corrected, and the
+module examples save their files with `%%writefile`. In `code/robot_system/`, emoji were removed from the messages of
+`classes/robot_class.py`; the other files are unchanged. *Python and C++ in ROS 2*, the practice programs in
+`code/examples/`, and the practical examples were written for this course. The screenshot shows the VS Code
+Marketplace; VS Code, Jupyter, and the other products named in this lecture belong to their owners.
+
+**Diagrams:** the eleven diagrams in the lecture content are displayed, as in the original, from the original
+repository; they are not stored in this repository and are not covered by its license notice. Eight of them, on lists,
+tuples, dictionaries, indentation, `while` and `for` loops, `range()`, and class methods, are graphics by
+[PYnative](https://pynative.com/) and belong to their owner. The source of the other three, on variable naming, data
+type conversion, and parameters and arguments, is not recorded.
 
 ---
 
